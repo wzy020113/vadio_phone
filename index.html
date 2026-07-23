@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111c2d" />
+    <meta name="description" content="影视检索台，搜索电视剧、电影和综艺，并快速跳转到常用视频平台。" />
+    <title>影视检索台 | Find your next watch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="影视检索台首页">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>
+            <strong>影视检索台</strong>
+            <small>FIND YOUR NEXT WATCH</small>
+          </span>
+        </a>
+        <nav class="topnav" aria-label="主导航">
+          <a href="#search">找影视</a>
+          <a href="#resolver">播放解析</a>
+          <a href="#about">关于本站</a>
+        </nav>
+        <div class="status-pill"><i></i> 在线检索</div>
+      </header>
+
+      <main id="top">
+        <section class="hero" id="search">
+          <div class="hero-copy">
+            <p class="eyebrow"><span>01</span> SEARCH DESK</p>
+            <h1>把今晚想看的，<em>找出来。</em></h1>
+            <p class="hero-intro">搜索电视剧、电影和综艺，浏览海报与简介，再去熟悉的平台继续观看。</p>
+          </div>
+          <div class="search-panel">
+            <form id="search-form" class="search-form" role="search">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="search-input" type="search" autocomplete="off" placeholder="输入剧名，例如：繁花、漫长的季节" aria-label="搜索影视名称" />
+              <button class="search-button" type="submit"><span>搜索</span><b aria-hidden="true">↗</b></button>
+            </form>
+            <div class="quick-row">
+              <span>试试搜索</span>
+              <button type="button" class="quick-chip" data-query="繁花">繁花</button>
+              <button type="button" class="quick-chip" data-query="庆余年">庆余年</button>
+              <button type="button" class="quick-chip" data-query="黑暗荣耀">黑暗荣耀</button>
+            </div>
+          </div>
+          <div class="hero-index" aria-hidden="true">2026<br /><span>VOL. 01</span></div>
+        </section>
+
+        <section class="workspace-section" aria-labelledby="results-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span>02</span> DISCOVER</p>
+              <h2 id="results-heading">热门片单</h2>
+            </div>
+            <div class="result-tools">
+              <span id="result-count" class="result-count">精选内容</span>
+              <div class="filter-group" role="group" aria-label="内容类型筛选">
+                <button class="filter-button is-active" type="button" data-filter="all">全部</button>
+                <button class="filter-button" type="button" data-filter="电视剧">剧集</button>
+                <button class="filter-button" type="button" data-filter="电影">电影</button>
+              </div>
+            </div>
+          </div>
+          <div id="search-state" class="search-state" role="status" aria-live="polite"></div>
+          <div id="results-grid" class="results-grid"></div>
+        </section>
+
+        <section class="resolver-section" id="resolver" aria-labelledby="resolver-heading">
+          <div class="resolver-number" aria-hidden="true">03</div>
+          <div class="resolver-copy">
+            <p class="eyebrow"><span>03</span> PLAYER ACCESS</p>
+            <h2 id="resolver-heading">手里有链接？<br /><em>直接解析播放。</em></h2>
+            <p>粘贴爱奇艺、腾讯视频或优酷的影片链接，交给原来的解析接口处理。</p>
+          </div>
+          <form id="resolver-form" class="resolver-form">
+            <label for="resolver-input">视频链接</label>
+            <div class="resolver-input-row">
+              <input id="resolver-input" type="text" inputmode="url" placeholder="https://v.qq.com/..." aria-describedby="resolver-message" />
+              <button class="resolver-button" type="submit"><span>打开解析</span><b aria-hidden="true">↗</b></button>
+            </div>
+            <p id="resolver-message" class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="platform-section" id="about" aria-labelledby="platform-heading">
+          <div>
+            <p class="eyebrow"><span>04</span> WHERE TO WATCH</p>
+            <h2 id="platform-heading">去熟悉的平台<br />继续观看</h2>
+          </div>
+          <div class="platform-list">
+            <a href="https://www.iqiyi.com" target="_blank" rel="noreferrer" class="platform-item">
+              <span class="platform-logo iqiyi">IQ</span><span><strong>爱奇艺</strong><small>iQIYI</small></span><b aria-hidden="true">↗</b>
+            </a>
+            <a href="https://v.qq.com" target="_blank" rel="noreferrer" class="platform-item">
+              <span class="platform-logo tencent">Q</span><span><strong>腾讯视频</strong><small>TENCENT VIDEO</small></span><b aria-hidden="true">↗</b>
+            </a>
+            <a href="https://www.youku.com" target="_blank" rel="noreferrer" class="platform-item">
+              <span class="platform-logo youku">优</span><span><strong>优酷</strong><small>YOUKU</small></span><b aria-hidden="true">↗</b>
+            </a>
+            <a href="https://www.bilibili.com" target="_blank" rel="noreferrer" class="platform-item">
+              <span class="platform-logo bilibili">哔</span><span><strong>哔哩哔哩</strong><small>BILIBILI</small></span><b aria-hidden="true">↗</b>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>影视检索台 / PRIVATE WATCH DESK</span>
+        <span>数据来自公开影视资料接口 · 仅作检索与跳转使用</span>
+      </footer>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
